@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
-
-public class Mascota {
+public interface Mascota {
+    void jugar();
 }
